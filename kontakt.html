@@ -1,0 +1,329 @@
+<!DOCTYPE html>
+<html lang="cs">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Kontakt – Šicí dílna</title>
+  <meta name="description"
+    content="Kontaktujte Šicí dílnu — rádi vám připravíme nezávaznou nabídku na zakázkovou výrobu textilu.">
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body data-page="kontakt">
+
+  <!-- NAVIGATION -->
+  <nav class="nav" id="nav">
+    <div class="container nav__inner">
+      <a href="index.html" class="nav__logo" aria-label="Šicí dílna – domů">
+        <svg class="nav__logo-icon" viewBox="0 0 28 28" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+          <line class="stitch-line" x1="2" y1="14" x2="20" y2="14" />
+          <polygon class="needle" points="20,10 28,14 20,18" />
+        </svg>
+        Šicí dílna
+      </a>
+      <div class="nav__links">
+        <a href="stroje.html" class="nav__link">Stroje a zařízení</a>
+        <a href="sluzby.html" class="nav__link">Služby</a>
+        <a href="galerie.html" class="nav__link">Galerie</a>
+        <a href="videa.html" class="nav__link">Videa</a>
+        <a href="kontakt.html" class="nav__link">Kontakt</a>
+        <a href="kontakt.html" class="nav__cta">Poptat výrobu</a>
+      </div>
+      <button class="nav__hamburger" id="hamburger" aria-label="Otevřít menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+    <div class="nav__mobile-menu" id="mobileMenu">
+      <a href="stroje.html" class="nav__link">Stroje a zařízení</a>
+      <a href="sluzby.html" class="nav__link">Služby</a>
+      <a href="galerie.html" class="nav__link">Galerie</a>
+      <a href="videa.html" class="nav__link">Videa</a>
+      <a href="kontakt.html" class="nav__link">Kontakt</a>
+      <a href="kontakt.html" class="nav__cta">Poptat výrobu</a>
+    </div>
+  </nav>
+
+  <!-- PAGE HERO -->
+  <section class="page-hero">
+    <div class="container page-hero__content">
+      <h1 class="page-hero__heading">Kontaktujte nás</h1>
+      <p class="page-hero__sub">Rádi vám připravíme nezávaznou nabídku</p>
+      <div class="breadcrumb">
+        <a href="index.html">Úvod</a>
+        <span class="breadcrumb__sep">→</span>
+        <span>Kontakt</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT SECTION -->
+  <section class="contact">
+    <div class="container">
+      <div class="contact__grid">
+
+        <!-- LEFT — CONTACT FORM -->
+        <div class="fade-up">
+          <p class="section-eyebrow">Poptávka</p>
+          <h2 class="section-heading">Popište nám svůj projekt</h2>
+
+          <!-- TODO: Add form action/method or connect to a backend or email service -->
+          <form class="contact-form" id="contactForm" novalidate>
+            <div class="form-row">
+              <div class="form-group">
+                <label for="name">Jméno a příjmení <span class="required">*</span></label>
+                <input type="text" id="name" name="name" required placeholder="Jan Novák">
+              </div>
+              <div class="form-group">
+                <label for="company">Firma</label>
+                <input type="text" id="company" name="company" placeholder="Název firmy">
+              </div>
+            </div>
+
+            <div class="form-row">
+              <div class="form-group">
+                <label for="email">E-mail <span class="required">*</span></label>
+                <input type="email" id="email" name="email" required placeholder="jan@firma.cz">
+              </div>
+              <div class="form-group">
+                <label for="phone">Telefon</label>
+                <input type="tel" id="phone" name="phone" placeholder="+420 ...">
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label for="quantity">Počet kusů <span class="required">*</span></label>
+              <select id="quantity" name="quantity" required>
+                <option value="" disabled selected>Vyberte rozsah</option>
+                <option value="200-500">200–500 ks</option>
+                <option value="500-1000">500–1 000 ks</option>
+                <option value="1000-5000">1 000–5 000 ks</option>
+                <option value="5000+">5 000+ ks</option>
+              </select>
+            </div>
+
+            <div class="form-group">
+              <label for="message">Popis zakázky <span class="required">*</span></label>
+              <textarea id="message" name="message" required
+                placeholder="Popište nám, co potřebujete — typ výrobku, materiál, termín dodání..."></textarea>
+            </div>
+
+            <div class="form-group">
+              <label for="attachment">Příloha</label>
+              <input type="file" id="attachment" name="attachment" accept=".pdf,.doc,.docx,.jpg,.png,.zip">
+            </div>
+
+            <button type="submit" class="btn-primary btn-primary--large">Odeslat poptávku</button>
+          </form>
+
+          <div class="form-success" id="formSuccess">
+            ✅ Děkujeme! Ozveme se vám do 48 hodin.
+          </div>
+        </div>
+
+        <!-- RIGHT — CONTACT INFO -->
+        <div class="contact-info fade-up">
+          <div class="contact-info__item">
+            <div class="contact-info__icon">
+              <svg viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path
+                  d="M17 13.5V16C17 16.55 16.55 17 16 17C9.37 17 4 11.63 4 5C4 4.45 4.45 4 5 4H7.5C7.78 4 8.02 4.19 8.07 4.47C8.25 5.47 8.58 6.43 9.04 7.32L7.72 8.64C8.65 10.53 10.47 12.35 12.36 13.28L13.68 11.96C14.57 12.42 15.53 12.75 16.53 12.93C16.81 12.98 17 13.22 17 13.5Z"
+                  stroke="currentColor" stroke-width="1.3" stroke-linecap="round" />
+              </svg>
+            </div>
+            <div>
+              <p class="contact-info__label">Telefon</p>
+              <p class="contact-info__value"><a href="tel:+420773400035">+420 773 400 035</a></p>
+            </div>
+          </div>
+
+          <div class="contact-info__item">
+            <div class="contact-info__icon">
+              <svg viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <rect x="3" y="4.5" width="14" height="11" rx="2" stroke="currentColor" stroke-width="1.3" />
+                <path d="M3 6.5L10 11L17 6.5" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" />
+              </svg>
+            </div>
+            <div>
+              <p class="contact-info__label">E-mail</p>
+              <p class="contact-info__value"><a href="mailto:info@sici-dilna.com">info@sici-dilna.com</a></p>
+            </div>
+          </div>
+
+          <div class="contact-info__item">
+            <div class="contact-info__icon">
+              <svg viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path d="M10 2C6.69 2 4 4.69 4 8C4 12.5 10 18 10 18C10 18 16 12.5 16 8C16 4.69 13.31 2 10 2Z"
+                  stroke="currentColor" stroke-width="1.3" />
+                <circle cx="10" cy="8" r="2.5" stroke="currentColor" stroke-width="1.3" />
+              </svg>
+            </div>
+            <div>
+              <p class="contact-info__label">Adresa</p>
+              <p class="contact-info__value">HALFWAY s.r.o.<br>Strašice 70<br>338 45 Strašice</p>
+            </div>
+          </div>
+
+          <div class="contact-info__item">
+            <div class="contact-info__icon">
+              <svg viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <circle cx="10" cy="10" r="8" stroke="currentColor" stroke-width="1.3" />
+                <path d="M10 5V10L13 13" stroke="currentColor" stroke-width="1.3" stroke-linecap="round"
+                  stroke-linejoin="round" />
+              </svg>
+            </div>
+            <div>
+              <p class="contact-info__label">Otevírací doba</p>
+              <p class="contact-info__value">Po–Pá: 7:00–16:00</p>
+            </div>
+          </div>
+
+          <div class="contact-map">
+            <iframe
+              src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d5494.354532233606!2d13.743076429472529!3d49.73345855416292!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x470b02f98c24c867%3A0x403c41d01918d3e1!2s338%2045%2C%20Stra%C5%A1ice%2070%2C%20338%2045%20Stra%C5%A1ice!5e1!3m2!1scs!2scz!4v1773412967088!5m2!1scs!2scz"
+              width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy"
+              referrerpolicy="no-referrer-when-downgrade"></iframe>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ SECTION -->
+  <section class="faq">
+    <div class="container">
+      <div class="faq__header">
+        <p class="section-eyebrow">FAQ</p>
+        <h2 class="section-heading">Často kladené otázky</h2>
+      </div>
+      <div class="faq__list">
+
+        <div class="faq-item fade-up">
+          <button class="faq-item__question">
+            Jaká je minimální objednávka?
+            <svg class="faq-item__icon" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M12 5V19M5 12H19" stroke="currentColor" stroke-width="2" stroke-linecap="round" />
+            </svg>
+          </button>
+          <div class="faq-item__answer">
+            <p>Minimální objednávka pro zakázkovou výrobu je 200 kusů. U některých produktů je možné se domluvit
+              individuálně.</p>
+          </div>
+        </div>
+
+        <div class="faq-item fade-up">
+          <button class="faq-item__question">
+            Jak dlouho trvá výroba?
+            <svg class="faq-item__icon" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M12 5V19M5 12H19" stroke="currentColor" stroke-width="2" stroke-linecap="round" />
+            </svg>
+          </button>
+          <div class="faq-item__answer">
+            <p>Standardní dodací lhůta je 3–6 týdnů od schválení vzorku. Záleží na složitosti výrobku a objemu
+              objednávky.</p>
+          </div>
+        </div>
+
+        <div class="faq-item fade-up">
+          <button class="faq-item__question">
+            Dodáváte i do zahraničí?
+            <svg class="faq-item__icon" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M12 5V19M5 12H19" stroke="currentColor" stroke-width="2" stroke-linecap="round" />
+            </svg>
+          </button>
+          <div class="faq-item__answer">
+            <p>Ano, dodáváme po celé EU i mimo ni — letecky, lodní nebo pozemní dopravou.</p>
+          </div>
+        </div>
+
+        <div class="faq-item fade-up">
+          <button class="faq-item__question">
+            Poskytujete vzorkování?
+            <svg class="faq-item__icon" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M12 5V19M5 12H19" stroke="currentColor" stroke-width="2" stroke-linecap="round" />
+            </svg>
+          </button>
+          <div class="faq-item__answer">
+            <p>Ano, před sériovou výrobou vždy připravíme vzorky ke schválení.</p>
+          </div>
+        </div>
+
+        <div class="faq-item fade-up">
+          <button class="faq-item__question">
+            Mohu dodat vlastní materiál?
+            <svg class="faq-item__icon" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M12 5V19M5 12H19" stroke="currentColor" stroke-width="2" stroke-linecap="round" />
+            </svg>
+          </button>
+          <div class="faq-item__answer">
+            <p>Ano, pracujeme s materiálem klienta i s materiálem z naší zásoby.</p>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__grid">
+        <div>
+          <div class="footer__logo">Šicí dílna</div>
+          <p class="footer__tagline">Zakázková textilní výroba s důrazem na kvalitu a precizní zpracování. Od roku 2012
+            ve Strašicích.</p>
+        </div>
+        <div>
+          <h4 class="footer__col-title">Navigace</h4>
+          <a href="stroje.html" class="footer__link">Stroje a zařízení</a>
+          <a href="sluzby.html" class="footer__link">Služby</a>
+          <a href="galerie.html" class="footer__link">Galerie</a>
+          <a href="videa.html" class="footer__link">Videa</a>
+          <a href="kontakt.html" class="footer__link">Kontakt</a>
+        </div>
+        <div>
+          <h4 class="footer__col-title">Kontakt</h4>
+          <div class="footer__contact-item">
+            <svg viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path
+                d="M14 11.35V13.35C14 13.77 13.66 14.12 13.24 14.14C12.87 14.16 12.57 14.17 12.33 14.17C6.62 14.17 2 9.54 2 3.83C2 3.6 2.01 3.3 2.03 2.93C2.05 2.51 2.4 2.17 2.82 2.17H4.82C5.02 2.17 5.19 2.32 5.22 2.52C5.24 2.69 5.27 2.83 5.3 2.95C5.5 3.82 5.85 4.64 6.32 5.38L5.22 6.48C5.95 7.99 7.18 9.22 8.69 9.95L9.79 8.85C10.53 9.32 11.35 9.67 12.22 9.87C12.34 9.9 12.48 9.93 12.65 9.95C12.85 9.98 13 10.15 13 10.35L14 11.35Z"
+                stroke="currentColor" stroke-width="1.2" stroke-linecap="round" />
+            </svg>
+            <a href="tel:+420773400035">+420 773 400 035</a>
+          </div>
+          <div class="footer__contact-item">
+            <svg viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <rect x="2" y="3.5" width="12" height="9" rx="1.5" stroke="currentColor" stroke-width="1.2" />
+              <path d="M2 5L8 9L14 5" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" />
+            </svg>
+            <a href="mailto:info@sici-dilna.com">info@sici-dilna.com</a>
+          </div>
+          <div class="footer__contact-item">
+            <svg viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path
+                d="M8 1.5C5.24 1.5 3 3.74 3 6.5C3 10.38 8 14.5 8 14.5C8 14.5 13 10.38 13 6.5C13 3.74 10.76 1.5 8 1.5Z"
+                stroke="currentColor" stroke-width="1.2" />
+              <circle cx="8" cy="6.5" r="2" stroke="currentColor" stroke-width="1.2" />
+            </svg>
+            <span>HALFWAY s.r.o., Strašice 70, 338 45 Strašice</span>
+          </div>
+        </div>
+      </div>
+      <div class="footer__bottom">
+        <p class="footer__copy">© 2025 Šicí dílna – HALFWAY s.r.o.</p>
+        <div class="footer__langs">
+          <a href="index.html" class="footer__lang active" title="Česky">🇨🇿</a>
+          <a href="index-en.html" class="footer__lang" title="English">🇬🇧</a>
+          <a href="index-de.html" class="footer__lang" title="Deutsch">🇩🇪</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+  <script src="main.js"></script>
+</body>
+
+</html>

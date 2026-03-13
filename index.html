@@ -1,0 +1,338 @@
+<!DOCTYPE html>
+<html lang="cs">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Šicí dílna – Textilní výroba od roku 2012</title>
+  <meta name="description"
+    content="Zakázková a sériová výroba textilu od roku 2012. CNC řezání, ruční šití, mezinárodní doprava. Minimální objednávka od 200 ks.">
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body data-page="index">
+
+  <!-- =============================================
+       NAVIGATION
+       ============================================= -->
+  <nav class="nav" id="nav">
+    <div class="container nav__inner">
+      <a href="index.html" class="nav__logo" aria-label="Šicí dílna – domů">
+        <svg class="nav__logo-icon" viewBox="0 0 28 28" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+          <line class="stitch-line" x1="2" y1="14" x2="20" y2="14" />
+          <polygon class="needle" points="20,10 28,14 20,18" />
+        </svg>
+        Šicí dílna
+      </a>
+      <div class="nav__links">
+        <a href="stroje.html" class="nav__link">Stroje a zařízení</a>
+        <a href="sluzby.html" class="nav__link">Služby</a>
+        <a href="galerie.html" class="nav__link">Galerie</a>
+        <a href="videa.html" class="nav__link">Videa</a>
+        <a href="kontakt.html" class="nav__link">Kontakt</a>
+        <a href="kontakt.html" class="nav__cta">Poptat výrobu</a>
+      </div>
+      <button class="nav__hamburger" id="hamburger" aria-label="Otevřít menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+    <div class="nav__mobile-menu" id="mobileMenu">
+      <a href="stroje.html" class="nav__link">Stroje a zařízení</a>
+      <a href="sluzby.html" class="nav__link">Služby</a>
+      <a href="galerie.html" class="nav__link">Galerie</a>
+      <a href="videa.html" class="nav__link">Videa</a>
+      <a href="kontakt.html" class="nav__link">Kontakt</a>
+      <a href="kontakt.html" class="nav__cta">Poptat výrobu</a>
+    </div>
+  </nav>
+
+  <!-- =============================================
+       HERO SECTION
+       ============================================= -->
+  <section class="hero" id="hero">
+    <video autoplay muted loop playsinline class="hero-video">
+      <source src="./media/head.mp4" type="video/mp4">
+      <!-- TODO: Place hero.mp4 in the same directory as index.html -->
+    </video>
+    <div class="hero__overlay"></div>
+    <div class="hero__content">
+      <p class="hero__label">Textilní výroba od roku 2012</p>
+      <h1 class="hero__heading">Šijeme s přesností.<br>Dodáváme s jistotou.</h1>
+      <p class="hero__sub">Zakázková a sériová výroba textilu pro náročné klienty. Minimální objednávka od 200 ks.</p>
+      <div class="hero__buttons">
+        <a href="kontakt.html" class="btn-primary">Poptat výrobu</a>
+        <a href="sluzby.html" class="btn-ghost">Naše služby</a>
+      </div>
+    </div>
+    <div class="hero__scroll" aria-hidden="true">
+      <div class="hero__scroll-dot"></div>
+    </div>
+  </section>
+
+  <!-- =============================================
+       SERVICES STRIP
+       ============================================= -->
+  <section class="services" id="services">
+    <div class="container">
+      <div class="services__grid">
+        <div class="service-card fade-up">
+          <svg class="service-card__icon" viewBox="0 0 56 56" fill="none" xmlns="http://www.w3.org/2000/svg"
+            aria-hidden="true">
+            <path d="M28 6L30 2L32 6L30 48" stroke="currentColor" stroke-width="2" stroke-linecap="round" />
+            <path d="M30 48C30 50.2 28.2 52 26 52C23.8 52 22 50.2 22 48" stroke="currentColor" stroke-width="2"
+              stroke-linecap="round" />
+            <path d="M30 16C34 18 38 22 38 28" stroke="currentColor" stroke-width="1.5" stroke-dasharray="3 2"
+              stroke-linecap="round" />
+            <path d="M30 24C22 26 18 30 18 36" stroke="currentColor" stroke-width="1.5" stroke-dasharray="3 2"
+              stroke-linecap="round" />
+          </svg>
+          <h3 class="service-card__title">Design & střihy</h3>
+          <p class="service-card__desc">Tech pack, digitální konstrukce střihů, kreativní poradenství</p>
+        </div>
+        <div class="service-card fade-up">
+          <svg class="service-card__icon" viewBox="0 0 56 56" fill="none" xmlns="http://www.w3.org/2000/svg"
+            aria-hidden="true">
+            <circle cx="16" cy="44" r="5" stroke="currentColor" stroke-width="2" />
+            <circle cx="40" cy="44" r="5" stroke="currentColor" stroke-width="2" />
+            <path d="M19 40L36 10" stroke="currentColor" stroke-width="2" stroke-linecap="round" />
+            <path d="M37 40L20 10" stroke="currentColor" stroke-width="2" stroke-linecap="round" />
+            <path d="M24 22H32" stroke="currentColor" stroke-width="2" stroke-linecap="round" />
+          </svg>
+          <h3 class="service-card__title">Výroba</h3>
+          <p class="service-card__desc">CNC řezání, automatizovaná a ruční výroba, precizní zpracování</p>
+        </div>
+        <div class="service-card fade-up">
+          <svg class="service-card__icon" viewBox="0 0 56 56" fill="none" xmlns="http://www.w3.org/2000/svg"
+            aria-hidden="true">
+            <rect x="4" y="18" width="30" height="22" rx="2" stroke="currentColor" stroke-width="2" />
+            <path d="M34 28H46C47.1 28 48 28.9 48 30V38C48 39.1 47.1 40 46 40H34" stroke="currentColor"
+              stroke-width="2" />
+            <path d="M34 28L42 22" stroke="currentColor" stroke-width="2" stroke-linecap="round" />
+            <circle cx="14" cy="42" r="4" stroke="currentColor" stroke-width="2" fill="#FAF7F2" />
+            <circle cx="40" cy="42" r="4" stroke="currentColor" stroke-width="2" fill="#FAF7F2" />
+          </svg>
+          <h3 class="service-card__title">Doprava</h3>
+          <p class="service-card__desc">Doručení po EU i celosvětově — pozemní, lodní i letecká přeprava</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- =============================================
+       ABOUT SECTION
+       ============================================= -->
+  <section class="about" id="about">
+    <div class="container">
+      <div class="about__grid">
+        <div class="about__text fade-up">
+          <p class="section-eyebrow">O nás</p>
+          <h2 class="section-heading">Přes 10 let šijeme pro klienty po celém světě</h2>
+          <p>Od roku 2012 spojujeme tradiční řemeslnou zručnost s moderními technologiemi. Naše dílna ve Strašicích je
+            vybavena CNC řezacími stroji, průmyslovými šicími stroji a zkušeným týmem, který zvládne zakázky od
+            prototypu po sériovou výrobu.</p>
+          <p>Spolupracujeme s klienty z celé Evropy i zámoří. Ať už potřebujete zakázkovou konfekci, technický textil
+            nebo průmyslové šití — nabídneme řešení na míru s důrazem na kvalitu a dodržení termínů.</p>
+          <p>Každý projekt bereme jako partnerství. Proto klademe důraz na transparentní komunikaci a precizní provedení
+            od prvního kontaktu až po dodání hotových výrobků.</p>
+          <a href="kontakt.html" class="about__link">
+            Zjistit více
+            <svg viewBox="0 0 18 18" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M4 9H14M14 9L10 5M14 9L10 13" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                stroke-linejoin="round" />
+            </svg>
+          </a>
+        </div>
+        <div class="about-photo fade-up">
+          <img src="./media/16_harmonica_1.jpg" scale="1.5" alt="Šicí dílna – workshop">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- =============================================
+       STATS BAR
+       ============================================= -->
+  <section class="stats" id="stats">
+    <div class="container">
+      <div class="stats__grid">
+        <div class="fade-up">
+          <div class="stat__number stat-number" data-target="356105" data-suffix="" data-separator=" ">0</div>
+          <div class="stat__label">Vyrobeno produktů</div>
+        </div>
+        <div class="fade-up">
+          <div class="stat__number stat-number" data-target="142" data-suffix="" data-separator="">0</div>
+          <div class="stat__label">Realizovaných projektů</div>
+        </div>
+        <div class="fade-up">
+          <div class="stat__number stat-number" data-target="65000" data-suffix=" ks" data-separator=" ">0</div>
+          <div class="stat__label">Roční výrobní kapacita</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- =============================================
+       PROCESS SECTION
+       ============================================= -->
+  <section class="process" id="process">
+    <div class="container">
+      <div class="process__header">
+        <p class="section-eyebrow">Postup</p>
+        <h2 class="section-heading">Jak spolupráce probíhá</h2>
+      </div>
+      <div class="process__timeline">
+        <div class="process__step fade-up">
+          <div class="process__number">1</div>
+          <h3 class="process__title">Poptávka</h3>
+          <p class="process__desc">Zašlete nám dotaz nebo technické podklady</p>
+        </div>
+        <div class="process__step fade-up">
+          <div class="process__number">2</div>
+          <h3 class="process__title">Návrh</h3>
+          <p class="process__desc">Připravíme střihy, technický nákres a nacenění</p>
+        </div>
+        <div class="process__step fade-up">
+          <div class="process__number">3</div>
+          <h3 class="process__title">Výroba</h3>
+          <p class="process__desc">Přesné CNC řezání a ruční šití s kontrolou kvality</p>
+        </div>
+        <div class="process__step fade-up">
+          <div class="process__number">4</div>
+          <h3 class="process__title">Dodání</h3>
+          <p class="process__desc">Doručení kamkoliv v EU i za oceán</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- =============================================
+       PORTFOLIO PREVIEW
+       ============================================= -->
+  <section class="portfolio" id="portfolio">
+    <div class="container">
+      <div class="portfolio__header">
+        <p class="section-eyebrow">Portfolio</p>
+        <h2 class="section-heading">Zajímavé projekty</h2>
+      </div>
+      <div class="portfolio__grid">
+        <div class="portfolio-card portfolio-item-1 fade-up">
+          <img src="./media/23-scaled.jpg" alt="">
+          <div class="portfolio-card__overlay"><span class="portfolio-card__btn">Zobrazit</span></div>
+        </div>
+        <div class="portfolio-card portfolio-item-2 fade-up">
+          <img src="./media/29-scaled.jpg" alt="">
+          <div class="portfolio-card__overlay"><span class="portfolio-card__btn">Zobrazit</span></div>
+        </div>
+        <div class="portfolio-card portfolio-item-3 fade-up">
+          <img src="./media/23-scaled.jpg" alt="">
+          <div class="portfolio-card__overlay"><span class="portfolio-card__btn">Zobrazit</span></div>
+        </div>
+        <div class="portfolio-card portfolio-item-4 fade-up">
+          <img src="./media/29-scaled.jpg" alt="">
+          <div class="portfolio-card__overlay"><span class="portfolio-card__btn">Zobrazit</span></div>
+        </div>
+      </div>
+      <div class="portfolio__footer">
+        <a href="galerie.html" class="btn-outline">Zobrazit celou galerii</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- =============================================
+       CLIENTS LOGOS
+       ============================================= -->
+  <section class="clients" id="clients">
+    <div class="container">
+      <div class="clients__header">
+        <p class="section-eyebrow">Reference</p>
+        <h2 class="section-heading">Spolupracujeme s</h2>
+      </div>
+      <div class="clients__grid">
+        <!-- TODO: Replace each div with an <img> tag pointing to the client's logo file -->
+        <div class="client-logo client-logo-1"><img src="./media/lasilueta-1.png" alt=""></div>
+        <div class="client-logo client-logo-2"><img src="./media/logo_em-es.png" alt=""></div>
+        <div class="client-logo client-logo-3"><img src="./media/simpo-1.png" alt=""></div>
+        <div class="client-logo client-logo-4"><img src="./media/slippsy.png" alt=""></div>
+        <div class="client-logo client-logo-5"><img src="./media/logo-elka.png" alt=""></div>
+        <div class="client-logo client-logo-6"><img src="./media/styx.png" alt=""></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- =============================================
+       CTA BANNER
+       ============================================= -->
+  <section class="cta-banner" id="cta">
+    <div class="container">
+      <div class="fade-up">
+        <h2 class="cta-banner__heading">Připraveni zahájit výrobu?</h2>
+        <p class="cta-banner__sub">Obraťte se na nás — rádi vám připravíme nezávaznou nabídku.</p>
+        <a href="kontakt.html" class="btn-primary btn-primary--large">Napsat nám</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- =============================================
+       FOOTER
+       ============================================= -->
+  <footer class="footer" id="footer">
+    <div class="container">
+      <div class="footer__grid">
+        <div>
+          <div class="footer__logo">Šicí dílna</div>
+          <p class="footer__tagline">Zakázková textilní výroba s důrazem na kvalitu a precizní zpracování. Od roku 2012
+            ve Strašicích.</p>
+        </div>
+        <div>
+          <h4 class="footer__col-title">Navigace</h4>
+          <a href="stroje.html" class="footer__link">Stroje a zařízení</a>
+          <a href="sluzby.html" class="footer__link">Služby</a>
+          <a href="galerie.html" class="footer__link">Galerie</a>
+          <a href="videa.html" class="footer__link">Videa</a>
+          <a href="kontakt.html" class="footer__link">Kontakt</a>
+        </div>
+        <div>
+          <h4 class="footer__col-title">Kontakt</h4>
+          <div class="footer__contact-item">
+            <svg viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path
+                d="M14 11.35V13.35C14 13.77 13.66 14.12 13.24 14.14C12.87 14.16 12.57 14.17 12.33 14.17C6.62 14.17 2 9.54 2 3.83C2 3.6 2.01 3.3 2.03 2.93C2.05 2.51 2.4 2.17 2.82 2.17H4.82C5.02 2.17 5.19 2.32 5.22 2.52C5.24 2.69 5.27 2.83 5.3 2.95C5.5 3.82 5.85 4.64 6.32 5.38L5.22 6.48C5.95 7.99 7.18 9.22 8.69 9.95L9.79 8.85C10.53 9.32 11.35 9.67 12.22 9.87C12.34 9.9 12.48 9.93 12.65 9.95C12.85 9.98 13 10.15 13 10.35L14 11.35Z"
+                stroke="currentColor" stroke-width="1.2" stroke-linecap="round" />
+            </svg>
+            <a href="tel:+420773400035">+420 773 400 035</a>
+          </div>
+          <div class="footer__contact-item">
+            <svg viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <rect x="2" y="3.5" width="12" height="9" rx="1.5" stroke="currentColor" stroke-width="1.2" />
+              <path d="M2 5L8 9L14 5" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" />
+            </svg>
+            <a href="mailto:info@sici-dilna.com">info@sici-dilna.com</a>
+          </div>
+          <div class="footer__contact-item">
+            <svg viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path
+                d="M8 1.5C5.24 1.5 3 3.74 3 6.5C3 10.38 8 14.5 8 14.5C8 14.5 13 10.38 13 6.5C13 3.74 10.76 1.5 8 1.5Z"
+                stroke="currentColor" stroke-width="1.2" />
+              <circle cx="8" cy="6.5" r="2" stroke="currentColor" stroke-width="1.2" />
+            </svg>
+            <span>HALFWAY s.r.o., Strašice 70, 338 45 Strašice</span>
+          </div>
+        </div>
+      </div>
+      <div class="footer__bottom">
+        <p class="footer__copy">© 2025 Šicí dílna – HALFWAY s.r.o.</p>
+        <div class="footer__langs">
+          <a href="index.html" class="footer__lang active" title="Česky">🇨🇿</a>
+          <a href="index-en.html" class="footer__lang" title="English">🇬🇧</a>
+          <a href="index-de.html" class="footer__lang" title="Deutsch">🇩🇪</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+  <script src="main.js"></script>
+</body>
+
+</html>
